@@ -13,12 +13,31 @@ function SmallBullet:init(x, y, dir, speed)
     self.physics.direction = dir
     -- Speed the bullet moves (pixels per frame at 30FPS)
     self.physics.speed = speed
+
+
+    self.hp = 1
+    self.shot_tp = 3
 end
 
 function SmallBullet:update()
     -- For more complicated bullet behaviours, code here gets called every update
 
     super.update(self)
+end
+
+function SmallBullet:onYellowShot(shot, damage)
+    self.shot_health = self.shot_health - damage
+    if self.shot_health <= 0 then
+        self:destroy(shot)
+    end
+    return "a", false
+end
+
+function SmallBullet:destroy(shot)
+    if self.shot_tp ~= 0 then
+        Game:giveTension(self.shot_tp)
+    end
+    self:remove()
 end
 
 return SmallBullet

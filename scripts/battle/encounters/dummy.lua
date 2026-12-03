@@ -18,4 +18,8 @@ function Dummy:init()
     --self:addEnemy("dummy")
 end
 
+function Dummy:onBattleStart()
+    
+end
+
 return Dummy

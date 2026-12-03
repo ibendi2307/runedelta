@@ -50,6 +50,8 @@ function StatusCondition:onUpdate(battler) end
 -- *(Override)* Called when your turn starts, before you select all of your actions.
 function StatusCondition:onTurnStart(battler) end
 
+
+
 -- *(Override)* Called after all actions have been finished.
 function StatusCondition:onActionsEnd(battler) end
 

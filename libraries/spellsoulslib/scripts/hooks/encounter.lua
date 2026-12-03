@@ -10,8 +10,8 @@ function Encounter:createSoul(x, y, color)
     elseif Game.battle.soulcolor == "pink" then
         return PinkSoul(x, y, color)
 
-    elseif Game.battle.soulcolor == "burning" then
-        return
+    elseif Game.battle.soulcolor == "yellow" then
+        return YellowSoul(x,y,0)
     end
 end
 
