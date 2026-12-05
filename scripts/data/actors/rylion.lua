@@ -63,5 +63,10 @@ function actor:init()
 
 end
 
+function actor:onTextSound(node,state)
+    
+    Assets.playSound("blips/rylion")
+end
+
 
 return actor
