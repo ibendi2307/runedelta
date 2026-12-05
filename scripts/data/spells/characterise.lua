@@ -3,12 +3,13 @@ local spell, super = Class(Spell, "characterise")
 function spell:init()
 
     super.init(self)
-    self.name = "PyroBurst"
+    self.name = "Characterise"
 
     self.cast_name = nil
-    self.cost = 80
+    self.cost = 80  
     self.tags = {"SOUL CHANGE"}
     self.target = "party"
+    
 
 
 

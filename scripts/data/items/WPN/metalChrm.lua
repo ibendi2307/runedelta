@@ -19,6 +19,9 @@ function weapon:init()
 
     } 
 
+    self.can_equip = {
+        rune = true
+    }
 
 
 end
