@@ -16,13 +16,15 @@ function character:init()
 
     self.has_spells = true
     self.has_act = false
-
+    self:addSpell("pyroburst")
     self.has_xact = true
 
     self.xact_color = {1, 0.48, 0}
     self.xact_name = "R-Action"
 
     self.health = 100
+
+    
 
     self.stats = {
         health = 100,
