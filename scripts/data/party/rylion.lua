@@ -20,6 +20,7 @@ function character:init()
 
     self.xact_color = {1, 0.48, 0}
     self.xact_name = "R-Action"
+    self.color = {1, 0.48, 0}
 
     self.health = 100
 
