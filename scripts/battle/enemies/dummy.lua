@@ -74,17 +74,18 @@ function Dummy:onAct(battler, name)
 
     elseif name == "Standard" then --X-Action
         -- Give the enemy 50% mercy
-        self:addMercy(50)
+        self:addMercy(-100)
         if battler.chara.id == "ralsei" then
-            -- R-Action text
-            return "* Ralsei bowed politely.\n* The dummy spiritually bowed\nin return."
+            Game.battle:startActCutscene("gurt", "evil_ralsee")
+        return
         elseif battler.chara.id == "susie" then
             -- S-Action: start a cutscene (see scripts/battle/cutscenes/dummy.lua)
             Game.battle:startActCutscene("dummy", "susie_punch")
-            return
-        else
-            -- Text for any other character (like Noelle)
-            return "* "..battler.chara:getName().." straightened the\ndummy's hat."
+           return
+        elseif battler.chara.id == "susie" then
+            -- S-Action: start a cutscene (see scripts/battle/cutscenes/dummy.lua)
+            Game.battle:startActCutscene("talking", "leon_talks")
+           return
         end
     end
 

@@ -10,7 +10,7 @@ function actor:init()
     --change when overworld sprites will be implemented
 
     self.width = 19
-    self.height = 37
+    self.height = 40
 
     self.hitbox = { 0, 25, 19, 14 }
 
@@ -22,9 +22,9 @@ function actor:init()
 
     self.voice = nil
 
-    self.portrait_path = nil
+    self.portrait_path = "face/rylion"
 
-    self.portrait_offset = nil
+    self.portrait_offset = {-15, -10}
 
     self.can_blush = false
 
@@ -51,7 +51,7 @@ function actor:init()
         ["battle/defeat"]       = {"battle/defeat", 1/15, false},
         ["battle/swooned"]      = {"battle/defeat", 1/15, false},
 
-        ["battle/transition"]   = {"sword_jump_down", 0.2, true},
+        ["battle/transition"]   = {"battle/transition", 0.2, true},
         ["battle/intro"]        = {"battle/attack", 1/15, true},
         ["battle/victory"]      = {"battle/victory", 1/10, false},
     }

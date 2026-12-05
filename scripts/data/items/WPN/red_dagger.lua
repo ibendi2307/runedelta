@@ -7,7 +7,7 @@ function weapon:init()
 
     self.type = "weapon"
 
-    self.description = "it's an orange dagger"
+    self.description = "Actually, it's more of an orange dagger."
 
     self.bonuses = {
         attack = 0,
@@ -16,6 +16,9 @@ function weapon:init()
     }
 
     self.reactions = {
+
+
+
 
     } -- you can add reactions here like: susie = "Uhhh... Ok." ; and so on
 
