@@ -5,14 +5,14 @@ function actor:init()
 
     self.name = "Leon"
 
-    self.color = {1, 0.48, 0}
+    self.color = {1, 0.32, 0}
 
     --change when overworld sprites will be implemented
 
-    self.width = 19
-    self.height = 40
+    self.width = 33
+    self.height = 52
 
-    self.hitbox = { 0, 25, 19, 14 }
+    self.hitbox = { 5, 38.5, 23, 14 }
 
     ------
     
@@ -26,7 +26,7 @@ function actor:init()
 
     self.portrait_offset = {-15, -10}
 
-    self.can_blush = false
+    self.can_blush = true
 
     self.talk_sprites = {}
 
@@ -58,7 +58,10 @@ function actor:init()
 
 
     self.offsets = {
-        ["battle/attackready"] = {3, 5}
+        ["battle/attackready"] = {3, 2},
+        ["battle/attack"] = {-10, -7},
+        ["battle/itemready"] = {7, 0},
+        ["battle/item"] = {7, -15~}
     }
 
 end

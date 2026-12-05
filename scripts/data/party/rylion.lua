@@ -11,17 +11,16 @@ function character:init()
 
     self.title = "" -- Add title (Either me Or Wicked)
     self.soul_priority = 1
-    self.soul_color = {1, 0.48, 0}
-    self.color = {1, 0.48, 0}
+    self.soul_color = {1, 0.32, 0}
+    self.color = {1, 0.32, 0}
 
     self.has_spells = true
     self.has_act = false
 
     self.has_xact = true
 
-    self.xact_color = {1, 0.48, 0}
+    self.xact_color = {1, 0.32, 0}
     self.xact_name = "R-Action"
-    self.color = {1, 0.48, 0}
 
     self.health = 100
 
