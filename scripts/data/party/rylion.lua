@@ -11,20 +11,20 @@ function character:init()
 
     self.title = "" -- Add title (Either me Or Wicked)
     self.soul_priority = 1
-    self.soul_color = {1, 0.48, 0}
-    self.color = {1, 0.48, 0}
+    self.soul_color = {1, 0.32, 0}
+    self.color = {1, 0.32, 0}
 
     self.has_spells = true
     self.has_act = false
     self:addSpell("pyroburst")
     self.has_xact = true
+
+    self.xact_color = {1, 0.32, 0}
     self.attack_sprite = "effects/claw"
     self.menu_icon = "party/rylion/head"
     self.head_icons = "party/rylion/icon"
     self.name_sprite = "party/rylion/name"
-    self.xact_color = {1, 0.48, 0}
     self.xact_name = "R-Action"
-    self.color = {1, 0.48, 0}
 
     self.health = 100
 
