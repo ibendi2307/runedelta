@@ -12,6 +12,7 @@ function character:init()
     self.title = "" -- Add title (Either me Or Wicked)
     self.soul_priority = 1
     self.soul_color = {1, 0.48, 0}
+    self.color = {1, 0.48, 0}
 
     self.has_spells = true
     self.has_act = false

@@ -165,6 +165,8 @@ function Lib:init()
 		return (self.statuses[status] ~= nil)
     end)
     
+
+
     HookSystem.hook(Battle, "nextTurn", function(orig, self)
         orig(self)
 		
@@ -242,7 +244,27 @@ function Lib:init()
 			end
         end
         return value
-    end)
+    end)	
+	HookSystem.hook(Encounter, "onBattleEnd", function (orig, ...)
+
+		for _, battler in ipairs(Game.battle.party) do
+			for id, status in pairs(battler.statuses) do
+				battler.statuses[id].statcon:onCure(battler, "BATTLE_END")
+				battler.statuses[id] = nil
+			end
+		end
+		
+	end)
+	HookSystem.hook(Encounter, "onGameOver", function (orig, ...)
+		for _, battler in ipairs(Game.battle.party) do
+			for id, status in pairs(battler.statuses) do
+				battler.statuses[id].statcon:onCure(battler, "GAME_OVER")
+				battler.statuses[id] = nil
+			end
+		end
+		
+	end)
+
 
     HookSystem.hook(ActionBoxDisplay, "draw", function(orig, self)
 		local i = 0
