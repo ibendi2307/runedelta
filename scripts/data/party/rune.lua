@@ -1,4 +1,4 @@
-local character, super = Class(PartyMember, "Runepart")
+local character, super = Class(PartyMember, "rune")
 
 function character:init()
     super.init(self)
