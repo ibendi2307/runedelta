@@ -7,8 +7,8 @@ function actor:init()
     self.name = "Rune (MY TAKE)"
 
     -- Width and height for this actor, used to determine its center
-    self.width = 23
-    self.height = 33
+    self.width = 30
+    self.height = 37
 
     -- Hitbox for this actor in the overworld (optional, uses width and height by default)
     self.hitbox = {6.5, 27.8, 13, 10}
@@ -55,8 +55,7 @@ function actor:init()
         ["battle/act_ready"]    = {"battle/actready", 0.2, false},
         ["battle/spell_ready"]  = {"battle/actready", 0.2, true},
         ["battle/item_ready"]   = {"battle/itemready", 0.2, true},
-        ["battle/defend_ready"] = {"battle/defendready", 1/15, false},
-        ["battle/defend"] = {"battle/defend", 0.2, false},
+        ["battle/defend_ready"] = {"battle/defend", 1/15, false},
 
         ["battle/act_end"]      = {"battle/actend", 1/15, false, next="battle/idle"},
 
@@ -66,7 +65,7 @@ function actor:init()
 
         ["battle/transition"]   = {"battle/transition", 0.2, true},
         ["battle/intro"]        = {"battle/attack", 1/15, false},
-        ["battle/victory"]      = {"battle/victory", 1/10, false},
+        ["battle/victory"]      = {"battle/actready", 1/10, false},
         ["battle/transition_out"] = {"battle/transition_out", 1/15, false}, 
     }
 
@@ -98,11 +97,11 @@ function actor:init()
         ["battle/act"] = {0, 0},
         ["battle/actend"] = {0, 0},
         ["battle/actready"] = {0, 0},
-        ["battle/item"] = {0, 0},
-        ["battle/itemready"] = {0, 0},
-        ["battle/defend"] = {0, 0},
+        ["battle/item"] = {5, 2},
+        ["battle/itemready"] = {4, 0},
+        ["battle/defend"] = {2, -3},
 
-        ["battle/defeat"] = {0, 0},
+        ["battle/defeat"] = {5, 20},
         ["battle/hurt"] = {0, 0},
 
         ["battle/intro"] = {0, 0},
