@@ -255,6 +255,8 @@ function Lib:init()
 		end
 		
 	end)
+
+
 	HookSystem.hook(Encounter, "onGameOver", function (orig, ...)
 		for _, battler in ipairs(Game.battle.party) do
 			for id, status in pairs(battler.statuses) do

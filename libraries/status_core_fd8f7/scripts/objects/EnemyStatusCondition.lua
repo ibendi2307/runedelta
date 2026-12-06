@@ -35,6 +35,9 @@ function EnemyStatusCondition:onStatus(battler) end
 -- *(Override)* Called when the status effect is overritten by another of the same ID.
 function EnemyStatusCondition:onMerge(battler, new) end
 
+function EnemyStatusCondition:onWave(battler,wave) end
+	
+
 -- *(Override)* Called every frame.
 function EnemyStatusCondition:onUpdate(battler) end
 

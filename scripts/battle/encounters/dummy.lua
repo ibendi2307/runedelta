@@ -15,7 +15,7 @@ function Dummy:init()
     self:addEnemy("dummy")
 
     --- Uncomment this line to add another!
-    --self:addEnemy("dummy")
+    self:addEnemy("dummy")
 end
 
 

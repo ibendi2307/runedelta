@@ -61,7 +61,7 @@ function actor:init()
         ["battle/attackready"] = {3, 2},
         ["battle/attack"] = {-10, -7},
         ["battle/itemready"] = {7, 0},
-        ["battle/item"] = {7, -15~}
+        ["battle/item"] = {7, -15}
     }
 
 end
@@ -70,6 +70,5 @@ function actor:onTextSound(node,state)
     
     Assets.playSound("blips/rylion")
 end
-
 
 return actor

@@ -13,7 +13,12 @@ end
 
 
 function spell:onCast(u,t)
-    
+    local allbattlers = Game.battle.enemies
+    if #allbattlers ~= 1 then
+        t.wave_override = "none"
+    else
+        -- add here an effect for attack decrease (written for myself)
+    end
 end
 
 return spell
