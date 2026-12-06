@@ -3,7 +3,7 @@ local character, super = Class(PartyMember, "rylion")
 function character:init()
     super.init(self)
 
-    self.name = "Rylion"
+    self.name = "Leon"
 
     self:setActor("rylionact")
 
@@ -24,7 +24,7 @@ function character:init()
     self.menu_icon = "party/rylion/head"
     self.head_icons = "party/rylion/icon"
     self.name_sprite = "party/rylion/name"
-    self.xact_name = "R-Action"
+    self.xact_name = "L-Action"
 
     self.health = 100
 

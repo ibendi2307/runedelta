@@ -3,11 +3,13 @@ local weapon, super = Class(Item,"metal_charm")
 function weapon:init()
     super.init(self)
 
-    self.name = "M. CHRM"
+    self.name = "Metal Charm"
+
+    self.icon = "gui/charm"
 
     self.type = "weapon"
 
-    self.description = "Basic Charm"
+    self.description = "It's shiny. Not much beside that."
 
     self.bonuses = {
         attack = 0,
@@ -16,11 +18,14 @@ function weapon:init()
     }
 
     self.reactions = {
-
+        rylion = "I already have a gold charm.",
+        rune = "A bit rusty.",
+        runeNEW = "A bit rusty."
     } 
 
     self.can_equip = {
-        rune = true
+        rune = true,
+        runeNEW = true
     }
 
 

@@ -7,7 +7,7 @@ function armor:init()
 
     self.type = "armor"
 
-    self.description = "PlaceHolder"
+    self.description = "Metal plate with cyan casing, has a faint cyan glow around it. Has a port on it..?"
 
     self.bonuses = {
         attack = 0,
