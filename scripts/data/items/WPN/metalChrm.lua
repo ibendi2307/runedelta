@@ -5,7 +5,7 @@ function weapon:init()
 
     self.name = "Metal Charm"
 
-    self.icon = "gui/charm"
+    self.icon = "ui/charm"
 
     self.type = "weapon"
 
@@ -20,7 +20,6 @@ function weapon:init()
     self.reactions = {
         rylion = "I already have a gold charm.",
         rune = "A bit rusty.",
-        runeNEW = "A bit rusty."
     } 
 
     self.can_equip = {

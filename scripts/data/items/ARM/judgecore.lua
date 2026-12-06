@@ -5,6 +5,8 @@ function armor:init()
 
     self.name = "JudgeCore"
 
+    self.icon = "ui/armor"
+
     self.type = "armor"
 
     self.description = "Bronze plate with golden casing, has a faint yellow glow around it. Has a port on it..?"
