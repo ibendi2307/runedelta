@@ -41,7 +41,7 @@ function character:init()
     self.stronger_absent = {"kris","susie","ralsei"}
 
     -- Weapon icon in equip menu
-    self.weapon_icon = "gui/charmbig"
+    self.weapon_icon = "ui/charmbig"
 
     -- Equipment (saved to the save file)
     self.has_spells = true
