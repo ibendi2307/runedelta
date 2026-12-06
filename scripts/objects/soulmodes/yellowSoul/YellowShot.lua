@@ -7,6 +7,7 @@ function object:init(x, y, angle)
     self:setOrigin(0.5,0.5)
     self:setSprite("souls/yellow/yellow_bullet")
     self:setHitbox(1,1,10,10)
+    self:setScale(2)
 
     self.physics = {
         speed = 16,

@@ -17,7 +17,7 @@ function spell:onCast(u,t)
     if #allbattlers ~= 1 then
         t.wave_override = "none"
     else
-        -- add here an effect for attack decrease (written for myself)
+        t:inflictStatus("atklow", 1) -- add here an effect for attack decrease (written for myself)
     end
 end
 
