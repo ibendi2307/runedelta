@@ -7,7 +7,7 @@ function character:init()
     self.name = "Rune"
 
     -- Actor (handles overworld/battle sprites)
-    self:setActor("rune")
+    self:setActor("runeMT")
 
     -- Display level (saved to the save file)
     self.level = 1
@@ -41,7 +41,7 @@ function character:init()
     self.stronger_absent = {"kris","susie","ralsei"}
 
     -- Weapon icon in equip menu
-    self.weapon_icon = "ui/menu/equip/sword"
+    self.weapon_icon = "gui/charmbig"
 
     -- Equipment (saved to the save file)
     self.has_spells = true
@@ -50,22 +50,22 @@ function character:init()
     self.lw_armor_default = "light/bandage"
 
     -- Character color (for action box outline and hp bar)
-    self.color = {0.6, 0.4, 1}
+    self.color = {1, 0, 0.21}
     -- Damage color (for the number when attacking enemies) (defaults to the main color)
-    self.dmg_color = {0.6, 0.4, 1}
+    self.dmg_color = {1, 0, 0.21}
     -- Attack bar color (for the target bar used in attack mode) (defaults to the main color)
-    self.attack_bar_color = {0.6, 0.4, 1}
+    self.attack_bar_color = {1, 0, 0.21}
     -- Attack box color (for the attack area in attack mode) (defaults to darkened main color)
-    self.attack_box_color = {0.6, 0.4, 1}
+    self.attack_box_color = {1, 0, 0.21}
     -- X-Action color (for the color of X-Action menu items) (defaults to the main color)
-    self.xact_color = {0.6, 0.4, 1}
+    self.xact_color = {1, 0, 0.21}
 
     -- Head icon in the equip / power menu
-    self.menu_icon = "party/kris/head"
+    self.menu_icon = "party/runeMT/head"
     -- Path to head icons used in battle
-    self.head_icons = "party/kris/icon"
+    self.head_icons = "party/runeMT/icon"
     -- Name sprite
-    self.name_sprite = "party/kris/name"
+    self.name_sprite = "party/runeMT/name"
 
     -- Effect shown above enemy after attacking it
     self.attack_sprite = "effects/attack/cut"

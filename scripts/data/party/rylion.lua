@@ -20,6 +20,8 @@ function character:init()
     self.has_xact = true
 
     self.xact_color = {1, 0.32, 0}
+    self.attack_bar_color = {1, 0.32, 0}
+    self.attack_box_color = {1, 0.32, 0}
     self.attack_sprite = "effects/claw"
     self.menu_icon = "party/rylion/head"
     self.head_icons = "party/rylion/icon"

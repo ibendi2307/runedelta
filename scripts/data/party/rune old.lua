@@ -1,13 +1,13 @@
-local character, super = Class(PartyMember, "runeNEW")
+local character, super = Class(PartyMember, "runeOLD")
 
 function character:init()
     super.init(self)
 
     -- Display name
-    self.name = "Rune (NEW)"
+    self.name = "Rune (OLD))"
 
     -- Actor (handles overworld/battle sprites)
-    self:setActor("runeMT")
+    self:setActor("rune")
 
     -- Display level (saved to the save file)
     self.level = 1
@@ -41,7 +41,7 @@ function character:init()
     self.stronger_absent = {"kris","susie","ralsei"}
 
     -- Weapon icon in equip menu
-    self.weapon_icon = "gui/charmbig"
+    self.weapon_icon = "ui/menu/equip/sword"
 
     -- Equipment (saved to the save file)
     self.has_spells = true
@@ -50,22 +50,22 @@ function character:init()
     self.lw_armor_default = "light/bandage"
 
     -- Character color (for action box outline and hp bar)
-    self.color = {1, 0, 0.21}
+    self.color = {0.6, 0.4, 1}
     -- Damage color (for the number when attacking enemies) (defaults to the main color)
-    self.dmg_color = {1, 0, 0.21}
+    self.dmg_color = {0.6, 0.4, 1}
     -- Attack bar color (for the target bar used in attack mode) (defaults to the main color)
-    self.attack_bar_color = {1, 0, 0.21}
+    self.attack_bar_color = {0.6, 0.4, 1}
     -- Attack box color (for the attack area in attack mode) (defaults to darkened main color)
-    self.attack_box_color = {1, 0, 0.21}
+    self.attack_box_color = {0.6, 0.4, 1}
     -- X-Action color (for the color of X-Action menu items) (defaults to the main color)
-    self.xact_color = {1, 0, 0.21}
+    self.xact_color = {0.6, 0.4, 1}
 
     -- Head icon in the equip / power menu
-    self.menu_icon = "party/runeMT/head"
+    self.menu_icon = "party/kris/head"
     -- Path to head icons used in battle
-    self.head_icons = "party/runeMT/icon"
+    self.head_icons = "party/kris/icon"
     -- Name sprite
-    self.name_sprite = "party/runeMT/name"
+    self.name_sprite = "party/kris/name"
 
     -- Effect shown above enemy after attacking it
     self.attack_sprite = "effects/attack/cut"
