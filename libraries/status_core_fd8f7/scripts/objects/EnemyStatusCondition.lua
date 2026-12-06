@@ -1,5 +1,5 @@
 --- EnemyStatusConditions are statuses that affect single battlers and do things to enemies. \
---- Status files should be placed inside `scripts/battle/statuses/`.
+--- Status files should be placed inside `scripts/battle/enemy_statuses/`.
 ---
 ---@class EnemyStatusCondition : Class
 ---

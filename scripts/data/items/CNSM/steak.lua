@@ -11,7 +11,7 @@ function item:init()
 
     self.description = "Well-Done steak made from cubes, nourishing. Heals 90 HP"
 
-    self.effect = "Heals 90 HP"
+    self.effect = "Heals\n90 HP"
 
     self.heal_amount = 90
 
@@ -27,3 +27,6 @@ function item:init()
 
     self.usable_in = "all"
 end
+
+
+return item

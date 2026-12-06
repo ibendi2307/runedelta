@@ -3,8 +3,17 @@ local effect, super = Class(EnemyStatusCondition, "atklow")
 function effect:init ()
     super.init(self)
     
+    self.default_turns = 1
+	
+	self.amplifier = 1
+	
+	-- The icon of the effect.
+	self.icon = "ui/dagger"
+	
+	self.hidden = false
+	
+	self.ampadd = false
 
-    self.name = "Damage Reduction"
 
 
 

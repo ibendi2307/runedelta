@@ -14,6 +14,10 @@ end
 
 function spell:onCast(u,t)
     local allbattlers = Game.battle.enemies
+    local atk = u.chara:getStats(false)["attack"]
+    local magic = u.chara:getStats(false)["magic"]
+    local formula = 4 * (atk + magic / 2)
+    t:hurt(formula, false)
     if #allbattlers ~= 1 then
         t.wave_override = "none"
     else
