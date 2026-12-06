@@ -5,7 +5,7 @@ function weapon:init()
 
     self.name = "Red Dagger"
 
-    self.icon = "gui/dagger"
+    self.icon = "ui/dagger"
 
     self.type = "weapon"
 

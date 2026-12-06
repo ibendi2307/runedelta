@@ -5,7 +5,7 @@ function weapon:init()
 
     self.name = "Metal Charm"
 
-    self.icon = "gui/charm"
+    self.icon = "ui/charm"
 
     self.type = "weapon"
 
