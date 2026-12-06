@@ -7,3 +7,5 @@ function effect:init ()
     self.name = "damage Reduction"
 
 end
+
+return effect
