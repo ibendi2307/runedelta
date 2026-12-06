@@ -82,12 +82,8 @@ function Dummy:onAct(battler, name)
             -- S-Action: start a cutscene (see scripts/battle/cutscenes/dummy.lua)
             Game.battle:startActCutscene("dummy", "susie_punch")
            return
-        elseif battler.chara.id == "rylion" then
-            -- S-Action: start a cutscene (see scripts/battle/cutscenes/dummy.lua)
-            Game.battle:startActCutscene("talking", "leon_talks")
-           return
         else
-            return  
+            return ""
         end
     end
 
