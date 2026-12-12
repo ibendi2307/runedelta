@@ -26,6 +26,7 @@ function weapon:init()
 
     } -- you can add reactions here like: susie = "Uhhh... Ok." ; and so on
 
+    self.bolt_speed = 8
 
     self.can_equip = {
         rylion = true

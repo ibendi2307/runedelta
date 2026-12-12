@@ -20,7 +20,7 @@
     "map": "room1",
 
     // The party. The first character is the player.
-    "party": ["kris", "susie", "ralsei"],
+    "party": ["rune", "rylion"],
 
     // The inventory. Contains three darkburgers, a cell phone and a shadow crystal by default.
     "inventory": {
@@ -34,13 +34,11 @@
             "weapon": "wood_blade",
             "armor": ["amber_card", "amber_card"]
         },
-        "susie": {
-            "weapon": "mane_ax",
-            "armor": ["amber_card", "amber_card"]
+        "rune" : {
+            "weapon" : "metal_charm"
         },
-        "ralsei": {
-            "weapon": "red_scarf",
-            "armor": ["amber_card", "amber_card"]
+        "rylion" : {
+            "weapon" : "red_dagger"
         }
     },
 

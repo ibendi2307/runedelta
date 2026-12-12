@@ -6,7 +6,7 @@ function spell:init()
     self.name = "PyroBurst"
 
     self.cast_name = nil
-    self.cost = 32
+    self.cost = 48
     self.tags = {"BURNING"}
     self.target = "ally"
     self.description = "Envelope your party member in flames to empower.\nStackable up to 5 times."
@@ -18,7 +18,8 @@ function spell:init()
 end
 
 function spell:onCast(u,t)
-    t:inflictStatus("burning", 2)
+    t:inflictStatus("burning", 3)
+    
 end
 
 return spell
