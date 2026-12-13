@@ -63,7 +63,7 @@ function actor:init()
         ["battle/attack"] = {-10, -7},
         ["battle/itemready"] = {7, 0},
         ["battle/item"] = {7, -15},
-        ["battle/spellready"] = {-8, 7}
+        ["battle/spellready"] = {-17, -29}
     }
 
 end

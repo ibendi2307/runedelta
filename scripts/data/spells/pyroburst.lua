@@ -19,7 +19,6 @@ end
 
 function spell:onCast(u,t)
     t:inflictStatus("burning", 3)
-    
 end
 
 return spell
