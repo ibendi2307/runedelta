@@ -9,8 +9,6 @@ function effect:init()
 
     self.desc = "* BURNING WITH POWER. ATK & ATK SPD INCREASED. DEALS " .. 5 * 1 + 6 .. " DMG"
 
-
-    self.vfx = nil
 end
 
 
@@ -69,7 +67,6 @@ function effect:onStatus(battler)
 end
 
 
-
 function effect:onTurnStart(battler)
     if battler.burnstack == nil then
         battler:hurt(5 * 1 + 6, true)
@@ -80,6 +77,7 @@ function effect:onTurnStart(battler)
 end
 
 function effect:onCure(battler, reason)
+    self.vfx:remove()
     local weapon = battler.chara:getWeapon()
     weapon.bolt_speed = battler.oldspeed
     print(battler.oldspeed)
