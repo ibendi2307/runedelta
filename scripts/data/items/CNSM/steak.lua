@@ -20,8 +20,8 @@ function item:init()
     self.target = "ally"
 
     self.reactions = {
-        rune = "Too greasy. Make me wanna throw up.",
-        rylion = "Tasty, Classic, Perfect!"
+        rune = "Too greasy. I'm about to throw up.",
+        rylion = "Finally, my favourite."
 
     }
 
