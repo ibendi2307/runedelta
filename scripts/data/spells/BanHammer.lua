@@ -17,7 +17,7 @@ function spell:onCast(u,t)
     local atk = u.chara:getStats(false)["attack"]
     local magic = u.chara:getStats(false)["magic"]
     local formula = 4 * (atk + magic / 2)
-    t:hurt(formula, false)
+    t:hurt(MathUtils.round(formula))
     if #allbattlers ~= 1 then
         t.wave_override = "none"
     else
