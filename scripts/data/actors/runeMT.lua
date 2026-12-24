@@ -7,11 +7,11 @@ function actor:init()
     self.name = "Rune (MY TAKE)"
 
     -- Width and height for this actor, used to determine its center
-    self.width = 30
+    self.width = 20
     self.height = 37
 
     -- Hitbox for this actor in the overworld (optional, uses width and height by default)
-    self.hitbox = {6.5, 27.8, 13, 10}
+    self.hitbox = {0, 27.8, 15, 10}
 
     -- A table that defines where the Soul should be placed on this actor if they are a player.
     -- First value is x, second value is y.
@@ -82,8 +82,8 @@ function actor:init()
         -- Movement offsets
         ["walk/left"] = {0, 0},
         ["walk/right"] = {0, 0},
-        ["walk/up"] = {0, 0},
-        ["walk/down"] = {0, 0},
+        ["walk/up"] = {-4, 0},
+        ["walk/down"] = {-4, 0},
 
         ["slide"] = {0, 0},
         ["slide_animated"] = {-5, -2},

@@ -4,10 +4,10 @@ function Dummy:init()
     super.init(self)
 
     -- Text displayed at the bottom of the screen at the start of the encounter
-    self.text = "* The tutorial begins...?"
+    self.text = "* The tutorial does NOT begin."
 
     -- Battle music ("battle" is rude buster)
-    self.music = "battle"
+    self.music = "battleR"
     -- Enables the purple grid battle background
     self.background = true
 

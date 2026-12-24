@@ -9,7 +9,7 @@ function character:init()
 
     self.level = Game.chapter
 
-    self.title = "" -- Add title (Either me Or Wicked)
+    self.title = "Fire Lion\nThe first one here."
     self.soul_priority = 1
     self.soul_color = {1, 0.32, 0}
     self.color = {1, 0.32, 0}
@@ -27,6 +27,9 @@ function character:init()
     self.head_icons = "party/rylion/icon"
     self.name_sprite = "party/rylion/name"
     self.xact_name = "L-Action"
+
+    self.menu_icon_offset = {0, 
+    2}
 
     self.health = 100
 

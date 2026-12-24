@@ -12,12 +12,15 @@ function armor:init()
     self.description = "Metal plate with cyan casing, has a faint cyan glow around it. Has a port on it..?"
 
     self.bonuses = {
-        attack = 0,
-        defense = 0,
+        attack = 1,
+        defense = 3,
         magic = 0
     }
 
     self.reactions = {
+        rune = "It's satisfying to look at...",
+        rylion = "Boring.",
+        atlas = "Huh, I needed this for a while."
 
     } 
 
