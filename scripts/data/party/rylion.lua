@@ -48,7 +48,7 @@ function character:init()
         magic = 3
     }
 
-    
 end
+
 
 return character

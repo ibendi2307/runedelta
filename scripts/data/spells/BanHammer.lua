@@ -17,11 +17,11 @@ function spell:onCast(u,t)
     local atk = u.chara:getStats(false)["attack"]
     local magic = u.chara:getStats(false)["magic"]
     local formula = 4 * (atk + magic / 2)
-    t:hurt(formula, false)
+    t:hurt(MathUtils.round(formula))
     if #allbattlers ~= 1 then
         t.wave_override = "none"
     else
-        t:inflictStatus("atklow", 1) -- add here an effect for attack decrease (written for myself)
+        t:inflictStatus("atklow", 1)
     end
 end
 

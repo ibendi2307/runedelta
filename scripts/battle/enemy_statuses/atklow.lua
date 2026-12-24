@@ -14,6 +14,7 @@ function effect:init ()
 	
 	self.ampadd = false
 
+	self.old = nil
 
 
 
@@ -21,11 +22,12 @@ end
 
 ---@param battler EnemyBattler
 function effect:onStatus(battler)
+	self.old = battler.attack
     battler.attack = battler.attack * 0.75
 end
 
 function effect:onCure(battler)
-    battler.attack = battler.attack / 0.75
+    battler.attack = self.old
     
 end
 
