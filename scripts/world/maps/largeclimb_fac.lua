@@ -10,7 +10,7 @@ return {
   tilewidth = 40,
   tileheight = 40,
   nextlayerid = 9,
-  nextobjectid = 95,
+  nextobjectid = 97,
   properties = {
     ["border"] = "city",
     ["music"] = "factory"
@@ -39,20 +39,18 @@ return {
       properties = {},
       objects = {
         {
-          id = 80,
-          name = "object",
+          id = 95,
+          name = "facbg",
           type = "",
           shape = "point",
-          x = 198.667,
-          y = 125.333,
+          x = 1020.06,
+          y = 221.5,
           width = 0,
           height = 0,
           rotation = 0,
           opacity = 1,
           visible = true,
-          properties = {
-            ["name"] = "factory"
-          }
+          properties = {}
         }
       }
     },
@@ -425,20 +423,6 @@ return {
           y = 320,
           width = 40,
           height = 40,
-          rotation = 0,
-          opacity = 1,
-          visible = true,
-          properties = {}
-        },
-        {
-          id = 94,
-          name = "",
-          type = "",
-          shape = "rectangle",
-          x = 625,
-          y = 482.5,
-          width = 0,
-          height = 0,
           rotation = 0,
           opacity = 1,
           visible = true,
@@ -946,7 +930,7 @@ return {
           type = "",
           shape = "rectangle",
           x = 1000,
-          y = 179,
+          y = 160,
           width = 40,
           height = 40,
           rotation = 0,
@@ -1018,8 +1002,8 @@ return {
           name = "spawn",
           type = "",
           shape = "point",
-          x = 21.223,
-          y = 299.038,
+          x = 31.8897,
+          y = 298.705,
           width = 0,
           height = 0,
           rotation = 0,

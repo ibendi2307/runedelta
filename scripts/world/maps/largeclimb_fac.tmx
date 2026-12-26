@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="50" height="30" tilewidth="40" tileheight="40" infinite="0" nextlayerid="9" nextobjectid="95">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="50" height="30" tilewidth="40" tileheight="40" infinite="0" nextlayerid="9" nextobjectid="97">
  <editorsettings>
   <export target="largeclimb_fac.lua" format="lua"/>
  </editorsettings>
@@ -9,10 +9,7 @@
  </properties>
  <tileset firstgid="1" source="runedelta.tsx"/>
  <objectgroup color="#ff00ff" id="8" name="objects">
-  <object id="80" name="object" x="198.667" y="125.333">
-   <properties>
-    <property name="name" value="factory"/>
-   </properties>
+  <object id="95" name="facbg" x="1020.06" y="221.5">
    <point/>
   </object>
  </objectgroup>
@@ -134,7 +131,6 @@
   <object id="90" type="climbarea" x="520" y="120" width="40" height="160"/>
   <object id="92" name="climbarea" x="800" y="440" width="40" height="40"/>
   <object id="93" type="climbarea" x="520" y="320" width="40" height="40"/>
-  <object id="94" x="625" y="482.5"/>
  </objectgroup>
  <objectgroup color="#0000ff" id="4" name="collision">
   <object id="2" x="0" y="200" width="400" height="40"/>
@@ -219,7 +215,7 @@
     <property name="marker" value="spawn"/>
    </properties>
   </object>
-  <object id="69" name="enemy" x="1000" y="179" width="40" height="40">
+  <object id="69" name="enemy" x="1000" y="160" width="40" height="40">
    <properties>
     <property name="actor" value="pingel"/>
     <property name="aura" type="bool" value="true"/>
@@ -245,7 +241,7 @@
   </object>
  </objectgroup>
  <objectgroup color="#aa00ff" id="7" name="markers">
-  <object id="1" name="spawn" x="21.223" y="299.038">
+  <object id="1" name="spawn" x="31.8897" y="298.705">
    <point/>
   </object>
   <object id="22" name="target" x="299.75" y="297">
