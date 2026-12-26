@@ -20,7 +20,6 @@ function ev:update()
     self.timer = self.timer + 1
 
     if self.timer % 5 == 0 then
-        print(self.timer % 100)
         if self.stayt > 0 then
             self.stayt = self.stayt - 1
             return
