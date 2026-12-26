@@ -17,4 +17,6 @@ function spell:init()
     
 end
 
+
+
 return spell
