@@ -7,7 +7,7 @@
   <property name="border" value="simple"/>
   <property name="music" value="wind"/>
  </properties>
- <tileset firstgid="1" source="runedelta.tsx"/>
+ <tileset firstgid="1" source="../tilesets/runedelta.tsx"/>
  <layer id="3" name="LY0" width="50" height="25">
   <data encoding="csv">
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,127,0,0,0,0,127,0,0,0,0,0,0,0,127,0,0,127,0,0,0,0,0,0,0,0,0,0,127,0,0,
