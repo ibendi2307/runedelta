@@ -21,10 +21,10 @@ return {
         if option == 1 then
             cutscene:text("* Got the JJSoda!")
             Game.inventory:tryGiveItem('jjsoda')
+            Game:setFlag("SodaAcq", true)
+            Game.world:getEvent(1):remove()
         else
-
             cutscene:text("* You decided it's best to leave it alone.")
-        
         end
     end
 }   
