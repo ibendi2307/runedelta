@@ -33,6 +33,9 @@ function actor:init()
     self.animations = {
         ["battle/idle"]         = {"battle/idle", 0.2, true},
 
+        ["ball"]                = {"ball", 0.2, true},
+        ["jump_ball_slow"]      = {"ball", 0.1, true},
+
         ["battle/attack"]       = {"battle/attack", 1/15, false},
         ["battle/act"]          = {"battle/act", 1/15, false},
         ["battle/spell"]        = {"battle/act", 1/15, false},
@@ -63,7 +66,8 @@ function actor:init()
         ["battle/attack"] = {-10, -7},
         ["battle/itemready"] = {7, 0},
         ["battle/item"] = {7, -15},
-        ["battle/spellready"] = {-17, -29}
+        ["battle/spellready"] = {-17, -29},
+        ["ball"] = {2, 10}
     }
 
 end

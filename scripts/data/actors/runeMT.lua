@@ -41,6 +41,7 @@ function actor:init()
     self.animations = {
         -- Movement animations
         ["slide"]               = {"slide_new", 4/30, true},
+        
 
         -- Battle animations
         ["battle/idle"]         = {"battle/idle", 1/6, true},
