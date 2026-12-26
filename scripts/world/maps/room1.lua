@@ -39,11 +39,11 @@ return {
       objects = {
         {
           id = 37,
-          name = "skiesbg",
+          name = "facbg",
           type = "",
           shape = "point",
-          x = 496.281,
-          y = 516.491,
+          x = 528.281,
+          y = 500.491,
           width = 0,
           height = 0,
           rotation = 0,
