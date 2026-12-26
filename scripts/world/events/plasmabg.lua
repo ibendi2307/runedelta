@@ -7,7 +7,7 @@ function ev:init(data)
     self:setOrigin(0.5,1)
     self:setParallax(0.1, 1)
     self:setScale(Game.world.width / 1000, Game.world.height / 1000)
-    self:setPosition(Game.world.width / 2, Game.world.height * 2)
+    self:setPosition(Game.world.width / 2, Game.world.height * 3)
     self:setSprite("background/gradient_fac")
     self.sprite:setWrap(true, false)
     self.stayt = 0
