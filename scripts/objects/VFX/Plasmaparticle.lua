@@ -22,8 +22,10 @@ function obj:update ()
     local time_value = Kristal.getTime() + self.random_offset
 
     local disp_x = Utils.wave(time_value * self.wave_speed, -self.wave_magnitude, self.wave_magnitude)
-
     self.x = self.orig_x + disp_x
+    if self.y < 0 then
+        self:remove()
+    end
 end
 
 function obj:setSprite(sprite)

@@ -31,10 +31,10 @@ function ev:update()
             if self.scale_y <= Game.world.height / 1000 then
                 self.risen = false
             end
-        elseif self.scale_y <= Game.world.height / 1000 * 2 and not self.risen and self.stayt == 0 then
+        elseif self.scale_y <= Game.world.height / 1000 * 3 and not self.risen and self.stayt == 0 then
             --print("rise")
             self.scale_y = self.scale_y * 1.02
-            if self.scale_y >= Game.world.height / 1000 * 2 then
+            if self.scale_y >= Game.world.height / 1000 * 3 then
                 self.risen = true
                 self.stayt = 5
             end
