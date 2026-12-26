@@ -20,6 +20,7 @@ function weapon:init()
     self.reactions = {
         rylion = "I already have a gold charm.",
         rune = "A bit rusty.",
+        atlas = "Where do you expect me to put this on? My eye?"
     } 
 
     self.can_equip = {

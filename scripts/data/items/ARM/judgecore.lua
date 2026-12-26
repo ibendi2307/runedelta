@@ -12,13 +12,15 @@ function armor:init()
     self.description = "Bronze plate with golden casing, has a faint yellow glow around it. Has a port on it..?"
 
     self.bonuses = {
-        attack = 0,
-        defense = 0,
+        attack = 3,
+        defense = 1,
         magic = 0
     }
 
     self.reactions = {
-
+        rune = "The server definently needs this.",
+        rylion = "Dude, this has 'MOD' written on it.",
+        atlas = "I'm feeling more fair than ever!"
     } 
 
 

@@ -1,15 +1,15 @@
-local item, super = Class(HealItem, "steak")
+local item, super = Class(HealItem, "pixelsteak")
 
 function item:init()
     super.init(self)
     
-    self.name = "Steak"
+    self.name = "PixelSteak"
 
     self.type = "item"
 
     self.shop = "Well-done Steak"
 
-    self.description = "Well-Done steak made from cubes, nourishing. Heals 90 HP"
+    self.description = "Well-Done steak consisting of pixels, a bit sharp on the edges. Heals 90 HP"
 
     self.effect = "Heals\n90 HP"
 
@@ -21,7 +21,8 @@ function item:init()
 
     self.reactions = {
         rune = "Too greasy. I'm about to throw up.",
-        rylion = "Finally, my favourite."
+        rylion = "Finally, my favourite!",
+        atlas = "It's too sharp, hurts to eat."
 
     }
 

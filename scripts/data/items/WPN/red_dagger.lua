@@ -20,7 +20,8 @@ function weapon:init()
     self.reactions = {
 
         rylion = "Made this myself.",
-        rune = "That's very sharp... How do I put it on?"
+        rune = "That's very sharp... How do I put it on?",
+        atlas = "That's gonna melt my plating!"
 
 
     } -- you can add reactions here like: susie = "Uhhh... Ok." ; and so on

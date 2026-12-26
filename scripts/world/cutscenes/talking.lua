@@ -29,7 +29,6 @@ return {
 
             cutscene:text("* A pleasure to meet you then, Rylion!", "blush_smile", "ralsei")
             
-            
 
 
 

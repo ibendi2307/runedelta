@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="10" height="30" tilewidth="40" tileheight="40" infinite="0" nextlayerid="5" nextobjectid="11">
+ <properties>
+  <property name="border" value="city"/>
+  <property name="keepmusic" type="bool" value="true"/>
+ </properties>
+ <tileset firstgid="1" source="runedelta.tsx"/>
+ <layer id="1" name="LY1" width="10" height="30">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+121,122,123,124,121,122,123,124,121,122,
+141,142,143,144,141,142,143,144,141,142,
+161,162,163,164,161,162,163,164,161,162,
+181,182,183,184,181,182,183,184,181,182,
+5,3,3,3,3,3,3,3,3,4,
+8,2,2,2,2,2,2,2,2,9,
+8,2,10,1,1,1,1,1,1,7,
+8,2,9,82,81,81,82,81,81,82,
+8,2,9,81,82,81,81,82,81,81,
+8,2,9,81,81,82,81,81,82,81,
+8,2,9,81,82,82,81,82,82,81,
+8,2,9,101,102,101,101,102,101,101
+</data>
+ </layer>
+ <objectgroup color="#0000ff" id="2" name="collision">
+  <properties>
+   <property name="keepmusic" type="bool" value="true"/>
+  </properties>
+  <object id="1" x="120" y="1000" width="40" height="200"/>
+  <object id="2" x="160" y="1000" width="240" height="40"/>
+  <object id="3" x="0" y="840" width="400" height="40"/>
+  <object id="4" x="-40" y="880" width="40" height="320"/>
+  <object id="6" x="400" y="880" width="40" height="120"/>
+ </objectgroup>
+ <objectgroup color="#ff00ff" id="3" name="objects">
+  <object id="8" name="transition" x="0" y="1200" width="120" height="40">
+   <properties>
+    <property name="map" value="largeclimb_fac"/>
+    <property name="marker" value="exit1"/>
+   </properties>
+  </object>
+  <object id="10" name="chest" x="320" y="920" width="40" height="40">
+   <properties>
+    <property name="money" value="70"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#aa00ff" id="4" name="markers">
+  <object id="9" name="spawn" x="59.4545" y="1179.45">
+   <point/>
+  </object>
+ </objectgroup>
+</map>

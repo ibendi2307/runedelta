@@ -7,11 +7,11 @@ function actor:init()
     self.name = "Atlas"
 
     -- Width and height for this actor, used to determine its center
-    self.width = 30
-    self.height = 37
+    self.width = 29
+    self.height = 40
 
     -- Hitbox for this actor in the overworld (optional, uses width and height by default)
-    self.hitbox = {6.5, 27.8, 13, 10}
+    self.hitbox = {2.5, 31, 25, 10}
 
     -- A table that defines where the Soul should be placed on this actor if they are a player.
     -- First value is x, second value is y.

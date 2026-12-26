@@ -9,20 +9,19 @@ function weapon:init()
 
     self.type = "weapon"
 
-    self.description = "Diamond dagger made from cubes."
+    self.description = "A pixelated diamond dagger with a wooden handle."
 
     self.bonuses = {
-        attack = 2,
+        attack = 3,
         defense = 0,
         magic = -1
     }
 
     self.reactions = {
 
-        rylion = "Neat.",
-        rune = "Shiny. Maybe I could have a pin from diamonds.",
-        runeNEW = "That's very sharp... How do I put it on?"
-
+        rylion = "Noice.",
+        rune = "Wouldn't diamonds fit more as accessories?",
+        atlas = "Rich find! Would prefer a diamond hammer, though..."
 
     } -- you can add reactions here like: susie = "Uhhh... Ok." ; and so on
 

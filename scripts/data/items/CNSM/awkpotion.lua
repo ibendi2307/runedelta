@@ -4,15 +4,15 @@ function item:init()
 
     super.init(self)
     
-    self.name = "Awkward Potion"
+    self.name = "Awk. Potion"
 
     self.type = "item"
 
     self.shop = "Faliure"
 
-    self.description = "Water with something in it\nGives 32 TP"
+    self.description = "Water with something in it.\nGives 32 TP in battle."
 
-    self.effect = "Gives\n32 TP"
+    self.effect = "Gain\n32 TP in battle."
 
     self.tp_amount = 32
 
