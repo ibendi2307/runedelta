@@ -5,12 +5,14 @@ function ev:init(data)
 
     self:setOrigin(0.5,0.5)
 
+    self:setParallax(15)
+
     self:setSprite("background/Skies")
+    self.sprite:setWrap(true)
 end
 
 function ev:update()
     super.update(self)
-    
     
 end
 
