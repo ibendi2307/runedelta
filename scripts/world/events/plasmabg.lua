@@ -25,7 +25,7 @@ function ev:update()
             return
         end
         if self.risen == true then
-        self.scale_y = self.scale_y / 1.02
+        self.scale_y = self.scale_y / 1.05
         -- print("down")
             if self.scale_y <= Game.world.height / 1000 then
                 self.risen = false

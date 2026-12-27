@@ -10,7 +10,7 @@ return {
   tilewidth = 40,
   tileheight = 40,
   nextlayerid = 10,
-  nextobjectid = 169,
+  nextobjectid = 170,
   properties = {
     ["border"] = "simple",
     ["music"] = "wind"
@@ -20,7 +20,7 @@ return {
       name = "runedelta",
       firstgid = 1,
       filename = "runedelta.tsx",
-      exportfilename = "../../../scripts/world/tilesets/runedelta.lua"
+      exportfilename = "../../../scripts/world/tilesets/runedelta.lua"  
     }
   },
   layers = {
@@ -147,7 +147,7 @@ return {
         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         0, 0, 0, 0, 0, 0, 186, 187, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
-        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 92, 92, 92, 92, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        233, 235, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 92, 92, 92, 92, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 233, 234, 235, 0, 0, 0, 0, 0,
         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 128, 92, 92, 92, 92, 0, 92, 381, 381, 92, 0, 92, 92, 92, 92, 128, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 148, 92, 381, 381, 92, 0, 92, 92, 92, 92, 0, 92, 381, 381, 92, 148, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 168, 92, 92, 92, 92, 0, 0, 0, 0, 0, 0, 92, 92, 92, 92, 168, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
@@ -938,7 +938,10 @@ return {
           rotation = 0,
           opacity = 1,
           visible = true,
-          properties = {}
+          properties = {
+            ["map"] = "ladder_fac",
+            ["marker"] = "spawn"
+          }
         },
         {
           id = 88,
@@ -1403,8 +1406,8 @@ return {
           name = "target",
           type = "",
           shape = "point",
-          x = 577.864,
-          y = 739.614,
+          x = 543.364,
+          y = 700.114,
           width = 0,
           height = 0,
           rotation = 0,
@@ -1417,8 +1420,8 @@ return {
           name = "target",
           type = "",
           shape = "point",
-          x = 1261.75,
-          y = 660.75,
+          x = 1279.25,
+          y = 698.75,
           width = 0,
           height = 0,
           rotation = 0,
@@ -1431,8 +1434,8 @@ return {
           name = "target",
           type = "",
           shape = "point",
-          x = 1262.75,
-          y = 738,
+          x = 1278.5,
+          y = 699,
           width = 0,
           height = 0,
           rotation = 0,
@@ -1445,8 +1448,8 @@ return {
           name = "target",
           type = "",
           shape = "point",
-          x = 579.091,
-          y = 663.455,
+          x = 542.591,
+          y = 700.455,
           width = 0,
           height = 0,
           rotation = 0,
@@ -1473,8 +1476,8 @@ return {
           name = "target",
           type = "",
           shape = "point",
-          x = 1265.25,
-          y = 701,
+          x = 1279.25,
+          y = 699.25,
           width = 0,
           height = 0,
           rotation = 0,
@@ -1487,8 +1490,22 @@ return {
           name = "target",
           type = "",
           shape = "point",
-          x = 578.545,
+          x = 543.295,
           y = 700.182,
+          width = 0,
+          height = 0,
+          rotation = 0,
+          opacity = 1,
+          visible = true,
+          properties = {}
+        },
+        {
+          id = 169,
+          name = "exit",
+          type = "",
+          shape = "point",
+          x = 40,
+          y = 440,
           width = 0,
           height = 0,
           rotation = 0,
